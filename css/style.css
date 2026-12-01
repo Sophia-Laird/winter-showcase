@@ -181,14 +181,33 @@ body{
    ========================================================== */
 
 /* G1: Gallery grid */
+.gallery-grid{
+  display: grid;
+  /* fr means "one share of the leftover space." */
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
 
+.tile{
+  margin: 0;
+}
 
 /* ==========================================================
    STRETCH (only after everything above is done and pushed)
    ========================================================== */
 
 /* S1: Responsive gallery */
+/*
+.gallery-grid{
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+*/
 
+/* the elements are set to autosize to the size of the screen and the new code makes it so the columns adjust to allow more elements show in each one */
 
 /* S2: Growing cards */
-
+/*
+.card{
+  flex: 1 1 260px;
+}
+*/
